@@ -1,0 +1,8 @@
+-- Параметры интеграции. Выполнять локально от суперпользователя.
+-- Реальные значения в репозиторий не коммитить.
+--
+-- ALTER DATABASE vpn_dwh SET vpn.remna_panel_url = 'https://panel.example.com';
+-- ALTER DATABASE vpn_dwh SET vpn.remna_api_key = 'replace-with-panel-api-token';
+-- ALTER DATABASE vpn_dwh SET vpn.telegram_bot_token = 'replace-with-telegram-bot-token';
+--
+-- Новые сессии подхватят значения сами. Уже открытые соединения нужно переоткрыть.

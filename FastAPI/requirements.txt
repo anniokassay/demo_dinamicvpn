@@ -1,0 +1,6 @@
+asyncpg
+fastapi
+uvicorn
+pydantic
+yookassa
+httpx

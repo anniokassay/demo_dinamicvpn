@@ -1,0 +1,18 @@
+.venv
+logs/
+__pycache__/
+*.py[cod]
+
+# Секреты и локальные дампы. В репозиторий попадают только *.example.
+.env
+**/.env
+scripts/server/.env
+
+# Одноразовые скрипты и выгрузки, в которых могут оказаться пароли или строки пользователей.
+FastAPI/create_remna_user.py
+vpn_dwh/users.sql
+vpn_dwh/init.txt
+vpn_dwh/vpn/documentation.txt
+
+# Граф знаний с абсолютными путями этой машины. Для демо не публикуется.
+graphify-out/

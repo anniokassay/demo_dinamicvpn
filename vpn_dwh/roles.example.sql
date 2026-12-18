@@ -1,0 +1,10 @@
+-- Роли приложения. Пароли задаются только на сервере.
+--
+-- CREATE ROLE vpn_admin LOGIN;
+-- CREATE ROLE fast_api LOGIN;
+-- ALTER ROLE vpn_admin PASSWORD 'set-locally';
+-- ALTER ROLE fast_api PASSWORD 'set-locally';
+--
+-- vpn_admin владеет схемой vpn и SECURITY DEFINER-функциями.
+-- fast_api — роль процесса FastAPI: USAGE на схему и EXECUTE на функции,
+-- без прямого DML в обход доменных процедур.

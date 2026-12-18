@@ -1,0 +1,12 @@
+
+curl -X POST http://localhost:8000/subscribe/add-tariff \
+-H "Content-Type: application/json" \
+-d '{
+    "pi_user_id": 1001,
+    "pi_tariff_id": 2,
+    "pi_order_id": 50001,
+    "pi_pay_amount": 299.99
+}'
+
+
+GET /subscribe/check_user?telegram_id=123456789&telegram_username=ivanov&referal_userid123

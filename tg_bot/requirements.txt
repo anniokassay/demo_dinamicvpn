@@ -1,0 +1,6 @@
+asyncpg
+fastapi
+uvicorn
+pydantic
+aiogram
+aiohttp
